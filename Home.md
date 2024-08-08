@@ -2,7 +2,7 @@
 
 ## Semana 1
 
-[Lanzamiento iteración 1](/Lanzamiento-iteración-1)
+[Lanzamiento iteración 1](./lanzamiento-iteración-1)
 
 ## Semana 2
 
