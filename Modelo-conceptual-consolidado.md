@@ -1,0 +1,3 @@
+# Modelo conceptual consolidado
+
+TODO
