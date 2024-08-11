@@ -6,6 +6,8 @@
 
 ## Semana 2
 
+[Modelo conceptuales individuales](./modelos-conceptuales-individuales)
+
 ## Semana 3
 
 ## Semana 4
