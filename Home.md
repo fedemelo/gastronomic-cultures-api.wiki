@@ -7,6 +7,7 @@
 ## Semana 2
 
 [Modelos conceptuales individuales](./modelos-conceptuales-individuales)
+[Model conceptual consolidado](./modelo-conceptual-consolidado)
 
 ## Semana 3
 
