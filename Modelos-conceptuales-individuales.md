@@ -84,6 +84,57 @@ Screenshot del modelo conceptual individual:
 
 Screenshot del modelo conceptual individual:
 
+![UML_Cultura_Individual](https://github.com/user-attachments/assets/08157d2c-9978-4591-a3c8-25c8d79f3cee)
+
+## Entidades, Atributos y Relaciones
+
+### 1. **Entidad: `Cultura`**
+   - **Atributos:**
+     - `nombre`: *String* - Representa el nombre de la cultura gastronómica.
+     - `descripcion`: *String* - Describe en detalle las características y peculiaridades de la cultura gastronómica.
+   - **Relaciones:**
+     - `1:*` con **Producto**: Una cultura gastronómica puede tener múltiples productos asociados.
+     - `1:*` con **Receta**: Una cultura gastronómica puede tener múltiples recetas asociadas.
+     - `1:*` con **Restaurante**: Una cultura gastronómica puede estar asociada con múltiples restaurantes.
+     - `N:M` con **País**: Una cultura gastronómica puede involucrar a múltiples países, y un país puede pertenecer a múltiples culturas gastronómicas.
+
+### 2. **Entidad: `Producto`**
+   - **Atributos:**
+     - `nombre`: *String* - Nombre del producto característico de una cultura gastronómica.
+     - `descripcion`: *String* - Descripción del producto, incluyendo sus usos y relevancia en la cultura.
+     - `historia`: *String* - Información histórica sobre el origen y evolución del producto.
+     - `categoria`: *String* - Categoría a la que pertenece el producto (ej. condimentos, ingredientes).
+   - **Relaciones:**
+     - `* : 1` con **Cultura**: Un producto pertenece a una única cultura gastronómica.
+
+### 3. **Entidad: `Receta`**
+   - **Atributos:**
+     - `nombre`: *String* - Nombre de la receta.
+     - `descripcion`: *String* - Descripción general de la receta.
+     - `foto`: *String* - URL o ruta a la imagen del plato.
+     - `proceso`: *String* - Instrucciones básicas para la preparación de la receta.
+     - `video`: *String* - URL a un video opcional que muestra la preparación.
+   - **Relaciones:**
+     - `* : 1` con **Cultura**: Una receta pertenece a una única cultura gastronómica.
+
+### 4. **Entidad: `Restaurante`**
+   - **Atributos:**
+     - `nombre`: *String* - Nombre del restaurante.
+     - `ciudad`: *String* - Ciudad donde se encuentra el restaurante.
+     - `pais`: *String* - País donde se ubica el restaurante.
+     - `estrellas`: *Integer* - Número de estrellas Michelin que posee el restaurante (si aplica).
+     - `fecha_consecucion`: *Date* - Fecha en la que el restaurante obtuvo las estrellas Michelin.
+   - **Relaciones:**
+     - `* : 1` con **Cultura**: Un restaurante puede estar relacionado con una o varias culturas gastronómicas.
+     - `N : M` con **País**: Un restaurante se encuentra en un país específico, y un país puede tener múltiples restaurantes.
+
+### 5. **Entidad: `País`**
+   - **Atributos:**
+     - `nombre`: *String* - Nombre del país.
+   - **Relaciones:**
+     - `N:M` con **Cultura**: Un país puede tener múltiples culturas gastronómicas y viceversa.
+     - `1:*` con **Restaurante**: Un país puede albergar múltiples restaurantes.
+
 
 
 ## Modelo conceptual individual - Federico Melo
