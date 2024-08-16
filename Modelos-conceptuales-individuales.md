@@ -140,7 +140,7 @@ Screenshot del modelo conceptual individual:
 
 Screenshot del modelo conceptual individual:
 
-![Modelo Conceptual Individual - Cultura Gastronómica](https://github.com/user-attachments/assets/69f47a87-90dd-43d2-9677-8d570f0d1ba1)
+![Modelo Conceptual Individual - Cultura Gastronómica](https://github.com/user-attachments/assets/64d09ec6-0d2b-406a-b406-6e1fb865062f)
 
 ### **`Country`**:
 Clase que representa un país.
