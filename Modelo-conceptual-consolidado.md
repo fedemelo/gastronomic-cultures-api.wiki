@@ -9,7 +9,7 @@
 | **Clase**     | **Descripción**                                                                 |
 |---------------|---------------------------------------------------------------------------------|
 | **Product**   | Representa un producto específico, con sus características básicas.             |
-| **Culture**   | Define la cultura asociada a un producto, receta o restaurante.                 |
+| **GastronomicCulture**   | Define la cultura asociada a un producto, receta o restaurante.      |
 | **Country**   | Contiene la información del país relacionado con la cultura o el restaurante.   |
 | **Recipe**    | Describe una receta en detalle, incluyendo su nombre, preparación y multimedia. |
 | **Restaurant**| Define un restaurante, incluyendo su localización y reconocimientos Michelin.   |
@@ -23,7 +23,7 @@
 | `history`         | String   | Historia del producto.                                        |
 | `category`        | String   | Categoría del producto.                                       |
 
-### Clase: Culture
+### Clase: GastronomicCulture
 
 | **Atributo**      | **Tipo** | **Descripción**                                               |
 |-------------------|----------|---------------------------------------------------------------|
