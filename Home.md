@@ -14,6 +14,8 @@
 
 ## Semana 3
 
+[Modelo conceptual con representaciones de detalle](./modelo-conceptual-con-representaciones-de-detalle)
+
 ## Semana 4
 
 ## Semana 5
