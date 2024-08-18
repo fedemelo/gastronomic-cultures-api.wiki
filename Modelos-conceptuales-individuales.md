@@ -20,7 +20,9 @@ Screenshot del modelo conceptual individual:
 Clase que representa la cultura gastronómica
 - Nombre(String): Nombre de la cultura gastronómica 
 - Descripción(String): Descripción de la cultura gastronómica 
+
 Relaciones:
+
 - Restaurante: Una cultura gastronómica esta asociada con varios restaurantes
 - Receta: Una cultura gastronómica esta asociada con varias recetas
 - Producto: Una cultura gastronómica esta asociada con varios productos
@@ -32,7 +34,9 @@ Clase que representa un restaurante
 - Ciudad(String): Ciudad donde se encuentra el restaurante
 - Estrellas(Integer): Número de estrellas Michelin del restaurante
 - Consecución(Date): Fecha de consecución de las estrellas Michelin
+
 Relaciones:
+
 - Cultura gastronómica: Un restaurante esta asociado con una o varias culturas gastronómicas
 - País: Un restaurante esta asociado con un país
 
@@ -43,7 +47,9 @@ Clase que representa una receta culinaria
 - Foto(String): URL de la foto de la receta
 - Preparación(String): Descripción de la preparación de la receta
 - Video(String): URL del video de la receta
+
 Relaciones:
+
 - Cultura gastronómica: Una receta esta asociada con una cultura gastronómica
 
 ### Producto
@@ -52,13 +58,17 @@ Clase que representa un producto
 - Descripción(String): Descripción del producto
 - Historia(String): Historia del producto
 - Categoría(String): Categoría del producto
+
 Relaciones:
+
 - Cultura gastronómica: Un producto esta asociado con una o mas culturas gastronómicas
 
 ### País
 Clase que representa un país
 - Nombre(String): Nombre del país
+
 Relaciones:
+
 - Cultura gastronómica: Un país esta asociado con varias culturas gastronómicas
 - Restaurante: Un país esta asociado con varios restaurantes
 
