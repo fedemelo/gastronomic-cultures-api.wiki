@@ -10,6 +10,8 @@
 
 [Modelo conceptual consolidado](./modelo-conceptual-consolidado)
 
+[Video del modelo conceptual consolidado](https://uniandes-my.sharepoint.com/:v:/g/personal/d_burgos_uniandes_edu_co/ES6x5KGGWaRLgl0uMwjTp20Bq8225pqq3q-RaGup3TQViw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N6QxrY)
+
 ## Semana 3
 
 ## Semana 4
