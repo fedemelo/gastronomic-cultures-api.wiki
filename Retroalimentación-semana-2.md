@@ -1,0 +1,3 @@
+El modelo contiene las clases, los atributos, las asociaciones entre clases y su cardinalidad basado en notaciones tipo UML
+El modelo individual está en la wiki del repositorio y conteniene los conceptos relevantes del enunciado
+Tal vez evaluar por casos de uso si se requiere una clase independendiente de categorías como complemento al producto para tener detalles de que tipos de productos pueden existir con ciertas especificaciones
