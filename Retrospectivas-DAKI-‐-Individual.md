@@ -16,17 +16,25 @@ En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de 
 | La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)                                                                                           | 5          |
 | Durante el ciclo, me ocupé de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en el Kanban (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | 5          |
 
+### ¿Qué debo dejar de hacer? (DROP)
+
 | ¿Qué debo dejar de hacer? (DROP)                                         | ¿Por qué quiero dejar de hacerlo?                                                                                    | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?             |
 | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | Debo dejar de aplazar la planeación de tareas en el tablero del proyecto | Porque es una tarea muy sencilla, de baja complejidad, que hace que se añada tiempo a la deuda del proyecto de clase | Que sea lo primero que hago antes de iniciar cualquier parte del trabajo |
+
+### ¿Qué debo empezar hacer? (ADD)
 
 | ¿Qué debo empezar a hacer? (ADD)                                        | ¿Por qué debo empezar a hacer esto?                                                                               | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?                                                |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
 | Leer documentación oficial y no solo limitarme a los recursos del curso | Porque hay alternativas a las explicadas en el curso que pueden añadir valor tanto al proyecto como a largo plazo | Después de ver los contenidos del curso, dedicar unos minutos a leer la documentación oficial de Nest y TypeORM |
 
+### ¿Qué debo seguir haciendo? (KEEP)
+
 | ¿Qué debo seguir haciendo? (KEEP)                                  | ¿Por qué quiero seguir haciéndolo?                                                                                             | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?     |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
 | Completar las entregas desde varios días antes de la fecha límite. | Porque dan una ventana de tiempo para hacer correcciones en caso de que sean necesarias y maximizan la calidad de las entregas | Usar recordatorios personales para poner fechas previas a la real |
+
+### ¿Qué debo hacer mejor? (IMPROVE)
 
 | ¿Qué debo hacer mejor? (IMPROVE)                      | ¿Por qué debo hacer más de esto?                                                                                   | ¿Qué acciones o compromisos me ayudarían a hacer más de esto? |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
