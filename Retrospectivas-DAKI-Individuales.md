@@ -1,12 +1,15 @@
 En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de cada uno de los integrantes del equipo Don't worry, be API.
 
 - [Retrospectivas DAKI Individuales](#modelos-conceptuales-individuales)
-  - [Retrospectiva DAKI individual - David Burgos](#modelo-conceptual-individual---david-burgos)
-  - [Retrospectiva DAKI individual - Nicolás Carvajal](#modelo-conceptual-individual---nicolás-carvajal)
-  - [Retrospectiva DAKI individual - Paula Daza](#modelo-conceptual-individual---paula-daza)
-  - [Retrospectiva DAKI individual - Federico Melo](#modelo-conceptual-individual---federico-melo)
+  - [Retrospectiva DAKI individual - David Burgos](#retrospectiva-daki---david-burgos)
+  - [Retrospectiva DAKI individual - Nicolás Carvajal](#retrospectiva-daki---nicolás-carvajal)
+  - [Retrospectiva DAKI individual - Paula Daza](#retrospectiva-daki---paula-daza-díaz)
+  - [Retrospectiva DAKI individual - Federico Melo](#retrospectiva-daki---federico-melo)
 
-# Retrospectivas DAKI - Paula Daza Díaz
+# Retrospectiva DAKI - David Burgos
+# Retrospectiva DAKI - Nicolás Carvajal
+
+# Retrospectiva DAKI - Paula Daza Díaz
 
 | Pregunta | Calificación |
 |----------|--------------|
@@ -40,3 +43,6 @@ En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de 
 | ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto? |
 |---------------------------------|---------------------------------|-------------------------------------------------------------|
 | Aprender de los errores | Debería hacer más de esto para impulsar el crecimiento del equipo y evitar cometer los mismos errores | Implementar sesiones específicas para analizar los errores pasados y extraer lecciones aprendidas para aplicarlas en futuros proyectos. |
+
+
+# Retrospectiva DAKI - Federico Melo
