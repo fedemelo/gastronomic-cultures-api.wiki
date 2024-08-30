@@ -1,5 +1,3 @@
-# Retrospectivas DAKI Individuales
-
 En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de cada uno de los integrantes del equipo Don't worry, be API.
 
 - [Retrospectivas DAKI Individuales](#modelos-conceptuales-individuales)
