@@ -1,4 +1,14 @@
-**Paula Daza Díaz - 202111276**
+# Retrospectivas DAKI Individuales
+
+En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de cada uno de los integrantes del equipo Don't worry, be API.
+
+- [Retrospectivas DAKI Individuales](#modelos-conceptuales-individuales)
+  - [Retrospectiva DAKI individual - David Burgos](#modelo-conceptual-individual---david-burgos)
+  - [Retrospectiva DAKI individual - Nicolás Carvajal](#modelo-conceptual-individual---nicolás-carvajal)
+  - [Retrospectiva DAKI individual - Paula Daza](#modelo-conceptual-individual---paula-daza)
+  - [Retrospectiva DAKI individual - Federico Melo](#modelo-conceptual-individual---federico-melo)
+
+# Retrospectivas DAKI - Paula Daza Díaz
 
 | Pregunta | Calificación |
 |----------|--------------|
