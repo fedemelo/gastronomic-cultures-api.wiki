@@ -18,6 +18,8 @@
 
 ## Semana 4
 
+[Retrospectivas DAKI Individuales](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E07/wiki/Retrospectivas-DAKI-%E2%80%90-Individual)
+
 ## Semana 5
 
 ## Semana 6
