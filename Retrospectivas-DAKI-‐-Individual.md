@@ -1,5 +1,8 @@
+# Retrospectivas DAKI Individuales
+
 En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de cada uno de los integrantes del equipo Don't worry, be API.
 
+- [Retrospectivas DAKI Individuales](#retrospectivas-daki-individuales)
 - [Retrospectiva DAKI - David Burgos](#retrospectiva-daki---david-burgos)
     - [¿Qué debo dejar de hacer? (DROP)](#qué-debo-dejar-de-hacer-drop)
     - [¿Qué debo empezar hacer? (ADD)](#qué-debo-empezar-hacer-add)
