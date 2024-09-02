@@ -1,12 +1,47 @@
 En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de cada uno de los integrantes del equipo Don't worry, be API.
 
-- [Retrospectivas DAKI Individuales](#modelos-conceptuales-individuales)
-  - [Retrospectiva DAKI individual - David Burgos](#retrospectiva-daki---david-burgos)
-  - [Retrospectiva DAKI individual - Nicolás Carvajal](#retrospectiva-daki---nicolás-carvajal)
-  - [Retrospectiva DAKI individual - Paula Daza](#retrospectiva-daki---paula-daza-díaz)
-  - [Retrospectiva DAKI individual - Federico Melo](#retrospectiva-daki---federico-melo)
+- [Retrospectiva DAKI - David Burgos](#retrospectiva-daki---david-burgos)
+    - [¿Qué debo dejar de hacer? (DROP)](#qué-debo-dejar-de-hacer-drop)
+    - [¿Qué debo empezar hacer? (ADD)](#qué-debo-empezar-hacer-add)
+    - [¿Qué debo seguir haciendo? (KEEP)](#qué-debo-seguir-haciendo-keep)
+    - [¿Qué debo hacer mejor? (IMPROVE)](#qué-debo-hacer-mejor-improve)
+- [Retrospectiva DAKI - Nicolás Carvajal](#retrospectiva-daki---nicolás-carvajal)
+    - [¿Qué debo dejar de hacer? (DROP)](#qué-debo-dejar-de-hacer-drop-1)
+    - [¿Qué debo empezar hacer? (ADD)](#qué-debo-empezar-hacer-add-1)
+    - [¿Qué debo seguir haciendo? (KEEP)](#qué-debo-seguir-haciendo-keep-1)
+    - [¿Qué debo hacer mejor? (IMPROVE)](#qué-debo-hacer-mejor-improve-1)
+- [Retrospectiva DAKI - Paula Daza Díaz](#retrospectiva-daki---paula-daza-díaz)
+    - [¿Qué debo dejar de hacer? (DROP)](#qué-debo-dejar-de-hacer-drop-2)
+    - [¿Qué debo empezar hacer? (ADD)](#qué-debo-empezar-hacer-add-2)
+    - [¿Qué debo seguir haciendo? (KEEP)](#qué-debo-seguir-haciendo-keep-2)
+    - [¿Qué debo hacer mejor? (IMPROVE)](#qué-debo-hacer-mejor-improve-2)
+- [Retrospectiva DAKI - Federico Melo](#retrospectiva-daki---federico-melo)
+    - [¿Qué debo dejar de hacer? (DROP)](#qué-debo-dejar-de-hacer-drop-3)
+    - [¿Qué debo empezar a hacer? (ADD)](#qué-debo-empezar-a-hacer-add)
+    - [¿Qué debo seguir haciendo? (KEEP)](#qué-debo-seguir-haciendo-keep-3)
+    - [¿Qué debo hacer mejor? (IMPROVE)](#qué-debo-hacer-mejor-improve-3)
 
 # Retrospectiva DAKI - David Burgos
+
+TODO
+
+### ¿Qué debo dejar de hacer? (DROP)
+
+TODO
+
+### ¿Qué debo empezar hacer? (ADD)
+
+TODO
+
+### ¿Qué debo seguir haciendo? (KEEP)
+
+TODO
+
+### ¿Qué debo hacer mejor? (IMPROVE)
+
+TODO
+
+
 # Retrospectiva DAKI - Nicolás Carvajal
 
 | Pregunta                                                                                                                                                                                         | Valoración |
@@ -78,3 +113,35 @@ En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de 
 
 
 # Retrospectiva DAKI - Federico Melo
+
+| Pregunta | Calificación |
+|----------|--------------|
+| Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad) | 5 |
+| Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior) | 5 |
+| La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad) | 5 |
+| Durante el ciclo me ocupé de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | 5 |
+
+### ¿Qué debo dejar de hacer? (DROP)
+
+| ¿Qué debo dejar de hacer? (DROP) | ¿Por qué quiero dejar de hacerlo? | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo? |
+|---------------------------------|---------------------------------|-------------------------------------------------------------|
+| Dejar de subestimar el tiempo necesario para la realización de código | Esto lleva a retrasos en la entrega final del proyecto | Asignar más tiempo para la realización de tareas de desarrollo. |
+
+### ¿Qué debo empezar a hacer? (ADD)
+
+| ¿Qué debo empezar a hacer? (ADD) | ¿Por qué debo empezar a hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto? |
+|---------------------------------|---------------------------------|-------------------------------------------------------------|
+| Tomar pausas activas durante las jornada de desarrollo | Ayudará a mantener la energía y la concentración a lo largo del desarrollo | Establecer recordatorios para realizar breves ejercicios de estiramiento o caminatas durante las jornadas de trabajo. |
+
+### ¿Qué debo seguir haciendo? (KEEP)
+
+| ¿Qué debo seguir haciendo? (KEEP) | ¿Por qué quiero seguir haciéndolo? | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo? |
+|----------------------------------|-----------------------------------|------------------------------------------------------------|
+| Mantener una comunicación clara y constante con el equipo | Es crucial para asegurar que todos estén alineados con los objetivos y el progreso del proyecto | Continuar con reuniones semanales de seguimiento para mantener la transparencia en el avance. |
+
+### ¿Qué debo hacer mejor? (IMPROVE)
+
+| ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto? |
+|---------------------------------|---------------------------------|-------------------------------------------------------------|
+| Mejorar la organización de las reuniones | Una mejor estructura de las reuniones hará que sean más eficientes y productivas | Crear una agenda clara antes de cada reunión y ceñirse a los tiempos establecidos. |
+
