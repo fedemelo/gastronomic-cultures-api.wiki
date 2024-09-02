@@ -26,23 +26,38 @@ En esta entrada de la wiki se presentan las retrospectivas DAKI individuales de 
 
 # Retrospectiva DAKI - David Burgos
 
-TODO
+| Pregunta                                                                                                                                                                                         | Valoración |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
+| Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)                                                   | 5          |
+| Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)                                                                         | 5          |
+| La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)                                                                                           | 5          |
+| Durante el ciclo, me ocupé de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en el Kanban (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | 5          |
 
 ### ¿Qué debo dejar de hacer? (DROP)
 
-TODO
+| ¿Qué debo dejar de hacer? (DROP)                                         | ¿Por qué quiero dejar de hacerlo?                                                                                    | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?             |
+| ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Dejar de procrastinar las tareas de documentación en la wiki | Retrasa el proceso de la entrega y puede demorar el trabajo de mis compañeros | Definir fechas limites propias antes de la entrega| 
 
 ### ¿Qué debo empezar hacer? (ADD)
 
-TODO
+| ¿Qué debo empezar a hacer? (ADD)                                        | ¿Por qué debo empezar a hacer esto?                                                                               | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?                                                |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Revisar la documentación del framework sobre como funciona internamente y cual es la fuente de errores comunes | Facilita el desarrollo de las funcionalidades internas de la aplicación y reduce el tiempo entre el surgimiento de un error y su resolución | Leer previamente la documentación  |
 
 ### ¿Qué debo seguir haciendo? (KEEP)
 
-TODO
+### ¿Qué debo seguir haciendo? (KEEP)
+
+| ¿Qué debo seguir haciendo? (KEEP)                                  | ¿Por qué quiero seguir haciéndolo?                                                                                             | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?     |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| Colaborar con mi equipo al momento de encontrar errores o dificultades | En el proceso de desarrollo es común que a dos personas les aparezca el mismo error o se encuentren la misma dificultad, la colaboración en equipo ayuda a solucionar de mejor forma estas situaciones  | Comunicarse activamente con los miembros del equipo |
 
 ### ¿Qué debo hacer mejor? (IMPROVE)
 
-TODO
+| ¿Qué debo hacer mejor? (IMPROVE)                      | ¿Por qué debo hacer más de esto?                                                                                   | ¿Qué acciones o compromisos me ayudarían a hacer más de esto? |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |
+| Escribir código limpio y bien estructurado | Escribir código limpio facilita el mantenimiento y la comprensión del proyecto, mejorando la colaboración y reduciendo errores | Revisar la aplicación constantemente y aplicar las buenas practicas de desarrollo |
 
 
 # Retrospectiva DAKI - Nicolás Carvajal
