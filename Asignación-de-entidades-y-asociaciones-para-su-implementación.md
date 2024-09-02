@@ -10,4 +10,5 @@ Para la asignación de entidades y asociaciones para su implementación, se hizo
 
 A continuación, se presenta la asignación de entidades y asociaciones para su implementación:
 
-TODO: Agregar imagen de la asignación de entidades y asociaciones para su implementación.
+![Modelo conceptual con asignación](https://github.com/user-attachments/assets/cac17df4-5c18-4aba-b00e-7b987c2d9a32)
+
