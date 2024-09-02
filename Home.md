@@ -22,6 +22,8 @@
 
 [Retrospectivas DAKI Individuales](./Retrospectivas-DAKI-%E2%80%90-Individual)
 
+[Retrospectiva DAKI consolidada](./Retrospectiva-DAKI-consolidada)
+
 ## Semana 5
 
 ## Semana 6
