@@ -2,7 +2,7 @@
 
 ## Revisión de las reglas de funcionamiento de la iteración 1
 
-Se realizó la reflexión de las reglas de funcionamiento de la iteración 1. Ser añadió una columna de comentarios en la que se indica si e cumplieron o no y si fueron útiles o no. En esencia, solo se determinó que era necesario modificar la última regla. 
+Se realizó la reflexión de las reglas de funcionamiento de la iteración 1. Ser añadió una columna de comentarios en la que se indica si se cumplieron o no y si fueron útiles o no. En esencia, solo se determinó que era necesario modificar la última regla. 
 
 La reflexión de las reglas de funcionamiento de la iteración 1 se encuentra en [este enlace](./lanzamiento-iteración-1#reglas-de-funcionamiento).
 
