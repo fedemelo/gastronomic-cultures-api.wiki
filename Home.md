@@ -29,6 +29,7 @@
 [Lanzamiento iteración 2](./lanzamiento-iteración-2)
 
 ## Semana 6
+[Listado de usuarios, credenciales para autenticarse y permisos](./listado-de-usuarios-credenciales-para-autenticarse-y-permisos)
 
 ## Semana 7
 
