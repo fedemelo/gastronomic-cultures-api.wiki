@@ -32,5 +32,6 @@
 [Listado de usuarios, credenciales para autenticarse y permisos](./listado-de-usuarios-credenciales-para-autenticarse-y-permisos)
 
 ## Semana 7
+[Implementación de Caché en API](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E07/wiki/Implementaci%C3%B3n-de-Cach%C3%A9-en-API)
 
 ## Semana 8
