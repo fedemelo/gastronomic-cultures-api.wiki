@@ -71,7 +71,7 @@ export class GastronomicCultureService {
 De igual manera, se implementó el caché en los métodos `findAll` de las demás clases del sistema, como **Countries**, **Products**, **Recipes**, y **Restaurants**, siguiendo el mismo patrón descrito anteriormente. Para cada clase, se configuró una clave específica de caché y se añadieron las relaciones correspondientes entre las entidades al momento de realizar la consulta.
 
 ### Configuración de los Datos
-Para medir el rendimiento de manera efectiva, se insertaron 100,000 registros en cada tabla que representa recursos y asociaciones en la base de datos. Estos datos se utilizaron para evaluar el rendimiento del API antes y después de implementar el caché.
+Para medir el rendimiento de manera efectiva, se insertaron 10,000 registros en cada tabla que representa recursos y asociaciones en la base de datos. Estos datos se utilizaron para evaluar el rendimiento del API antes y después de implementar el caché.
 
 ## Pruebas de Rendimiento con JMeter
 
