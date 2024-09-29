@@ -32,7 +32,7 @@
 [Listado de usuarios, credenciales para autenticarse y permisos](./listado-de-usuarios-credenciales-para-autenticarse-y-permisos)
 
 ## Semana 7
-[Implementación de caché en API](./Implementación-de-Caché-en-API.md)
+[Implementación de caché en API](./Implementación-de-Caché-en-API)
 
 ## Semana 8
 
