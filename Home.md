@@ -37,3 +37,4 @@
 ## Semana 8
 
 [Retrospectiva final del proyecto](./Retrospectiva-final-del-proyecto)
+[Video presentación final del proyecto](https://youtu.be/3SL5c97YIRU)
